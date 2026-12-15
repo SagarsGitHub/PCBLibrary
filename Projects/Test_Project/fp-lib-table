@@ -1,4 +1,4 @@
 (fp_lib_table
 	(version 7)
-	(lib (name "Test_Footprint_Library") (type "KiCad") (uri "C:/Users/sagar/Documents/PCBLibrary/Footprints") (options "") (descr "Test footprint library"))
+	(lib (name "Test_Footprint_Library") (type "KiCad") (uri "${KIPRJMOD}/../../Footprints") (options "") (descr "Test footprint library"))
 )
