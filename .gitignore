@@ -1,0 +1,16 @@
+# KiCad local settings, caches, and locks
+*.kicad_prl
+fp-info-cache
+~*.lck
+
+# KiCad backups and recovery files
+*-backups/
+.history/
+_autosave-*
+\#auto_saved_files#
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# Windows metadata
+Thumbs.db
+[Dd]esktop.ini
